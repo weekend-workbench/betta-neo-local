@@ -1,0 +1,7 @@
+{
+  "host": "gateway.example.invalid",
+  "port": 6668,
+  "protocol": "3.4",
+  "device_id": "YOUR_OWN_DEVICE_ID",
+  "local_key": "YOUR_OWN_LOCAL_KEY"
+}

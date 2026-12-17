@@ -1,0 +1,59 @@
+{
+  "title": "Betta Neo Local",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your Betta gateway",
+        "description": "Enter the gateway's local connection details from your own paired device. This integration currently supports LAN protocol 3.4.",
+        "data": {
+          "host": "Gateway IP or hostname",
+          "device_id": "Device ID",
+          "local_key": "Local key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update local key",
+        "description": "Enter the current local key for this paired gateway.",
+        "data": {
+          "local_key": "Local key"
+        }
+      },
+      "reconfigure": {
+        "title": "Gateway address and key",
+        "description": "Update the address if the gateway moved on your LAN. Enter a new local key only if the gateway was re-paired; leave it empty to keep the current key.",
+        "data": {
+          "host": "Gateway IP or hostname",
+          "local_key": "New local key (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not read the gateway using LAN protocol 3.4.",
+      "invalid_auth": "Gateway authentication failed. Check the local key.",
+      "invalid_key": "The local key must contain 16 ASCII characters.",
+      "invalid_input": "Enter a gateway address and device ID.",
+      "unsupported_device": "The gateway did not report the expected Betta data points."
+    },
+    "abort": {
+      "already_configured": "This gateway is already configured.",
+      "reauth_successful": "The local key was updated.",
+      "reconfigure_successful": "The gateway settings were updated."
+    }
+  },
+  "services": {
+    "turn": {
+      "name": "Turn",
+      "description": "Press, keep alive or release a held left/right turn. Repeat while held; a turn is released if no call arrives for 1.5 seconds.",
+      "fields": {
+        "direction": {
+          "name": "Direction",
+          "description": "left, right, or stop to release."
+        },
+        "resend": {
+          "name": "Resend",
+          "description": "Re-send the turn command to the gateway on every keep-alive call."
+        }
+      }
+    }
+  }
+}

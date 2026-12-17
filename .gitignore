@@ -1,0 +1,28 @@
+# Owner configuration and captured traffic stay local.
+private/
+work/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.bak*
+.env
+*.apk
+*.xapk
+*.so
+device-keys-*.json
+
+# Local images/screenshots are personal and stay untracked.
+*.jpeg
+*.jpg
+*.png
+backups/
+
+# Local agent/dev-workflow notes stay local.
+AGENTS.md
+PROMPT.md
+HANDOFF.md
+CHANGELOG.md
+BACKEND-CANDIDATES.md
+docs/DEPLOYMENT.md

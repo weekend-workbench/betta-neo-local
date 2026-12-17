@@ -1,0 +1,18 @@
+turn:
+  target:
+    entity:
+      integration: betta_neo
+      domain: select
+  fields:
+    direction:
+      required: true
+      selector:
+        select:
+          options:
+            - left
+            - right
+            - stop
+    resend:
+      default: true
+      selector:
+        boolean:

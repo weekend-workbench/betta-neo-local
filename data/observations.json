@@ -1,0 +1,32 @@
+{
+  "confidence": "OBSERVED",
+  "note": "Selected historical scalar values; not a full capture or current state",
+  "smart_time_values": [
+    0,
+    585,
+    1005
+  ],
+  "smart_transition": {
+    "before": {
+      "113": 0,
+      "122": "continuous",
+      "123": "paused"
+    },
+    "next_after_smart": {
+      "113": 585,
+      "122": "smart",
+      "123": "running"
+    },
+    "after_restoring_mode": {
+      "113": 585,
+      "122": "continuous",
+      "123": "paused"
+    }
+  },
+  "source": "historical status observation excerpt preserved here",
+  "unknowns": [
+    "Smart time semantics",
+    "physical operation",
+    "firmware compatibility"
+  ]
+}

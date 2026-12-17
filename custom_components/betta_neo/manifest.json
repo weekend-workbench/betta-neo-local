@@ -1,0 +1,15 @@
+{
+  "domain": "betta_neo",
+  "name": "Betta Neo Local",
+  "after_dependencies": [
+    "frontend",
+    "http"
+  ],
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/jasonacox/tinytuya/blob/master/PROTOCOL.md",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.3.1"
+}

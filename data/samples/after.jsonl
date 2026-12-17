@@ -1,0 +1,2 @@
+{"kind":"baseline","time":"2000-01-01T12:00:00Z","synthetic":true,"dps":{"106":false,"111":8,"112":170,"113":0,"115":0,"116":6,"120":"01021c025801","122":"continuous","123":"paused","127":"stop","129":true,"130":"stop","131":true,"132":24}}
+{"kind":"changes","time":"2000-01-01T12:00:10Z","synthetic":true,"changes":{"113":{"before_present":true,"after_present":true,"before":0,"after":585},"122":{"before_present":true,"after_present":true,"before":"continuous","after":"smart"},"123":{"before_present":true,"after_present":true,"before":"paused","after":"running"}}}

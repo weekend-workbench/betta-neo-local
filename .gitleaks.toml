@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Tests use obvious dummy local_key values"
+paths = ['''tests/''']

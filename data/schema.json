@@ -1,0 +1,544 @@
+{
+  "format_version": 1,
+  "product_id": "jz8dbq29h3vwyekb",
+  "app_package": "bettabot.com.cn",
+  "app_version": "1.0.4",
+  "confidence": "OBSERVED",
+  "source": "owner-local post-reload SDK snapshot (not published)",
+  "source_kind": "post-reload SDK object, not parsed cloud response",
+  "transports": {
+    "BLE": true,
+    "LAN": true,
+    "MQTT": true
+  },
+  "schema": [
+    {
+      "code": "switch_go",
+      "iconname": "icon-dp_power",
+      "id": 2,
+      "mode": "rw",
+      "name": "标志_无效",
+      "property": {
+        "type": "bool"
+      },
+      "type": "obj"
+    },
+    {
+      "code": "mode",
+      "iconname": "icon-dp_mode",
+      "id": 3,
+      "mode": "rw",
+      "name": "模式_无效",
+      "property": {
+        "range": [
+          "standby",
+          "random",
+          "smart",
+          "wall_follow",
+          "mop",
+          "spiral",
+          "left_spiral",
+          "right_spiral",
+          "left_bow",
+          "right_bow",
+          "partial_bow",
+          "chargego"
+        ],
+        "type": "enum"
+      },
+      "type": "obj"
+    },
+    {
+      "code": "status",
+      "iconname": "icon-dp_dust",
+      "id": 5,
+      "mode": "ro",
+      "name": "状态_无效",
+      "property": {
+        "range": [
+          "standby",
+          "smart_clean",
+          "wall_clean",
+          "spot_clean",
+          "mop_clean",
+          "goto_charge",
+          "charging",
+          "charge_done",
+          "paused",
+          "cleaning",
+          "sleep"
+        ],
+        "type": "enum"
+      },
+      "type": "obj"
+    },
+    {
+      "code": "dev_SN",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 101,
+      "mode": "rw",
+      "name": "SN",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_software_version",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 102,
+      "mode": "rw",
+      "name": "设备版本",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "switch_onoff",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 103,
+      "mode": "ro",
+      "name": "开关挡位",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "gateway_local_time",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 104,
+      "mode": "ro",
+      "name": "网关本地时间",
+      "property": {
+        "unit": "",
+        "min": 0,
+        "max": 1440,
+        "scale": 0,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_nickname",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 105,
+      "mode": "rw",
+      "name": "子设备昵称",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_offline_flag",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 106,
+      "mode": "rw",
+      "name": "子设备离线标志",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "gateway_sn",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 107,
+      "mode": "rw",
+      "name": "网关SN",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "gw_software_version",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 108,
+      "mode": "rw",
+      "name": "网关版本",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "country",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 109,
+      "mode": "rw",
+      "name": "国家",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "zip_code",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 110,
+      "mode": "rw",
+      "name": "邮编",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "bettery",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 111,
+      "mode": "rw",
+      "name": "当前电量",
+      "property": {
+        "unit": "hr",
+        "min": 0,
+        "max": 100,
+        "scale": 0,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "pool_temp_s",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 112,
+      "mode": "rw",
+      "name": "泳池水温",
+      "property": {
+        "unit": "℃",
+        "min": -400,
+        "max": 1000,
+        "scale": 1,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_smart_time",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 113,
+      "mode": "rw",
+      "name": "智能计划时间",
+      "property": {
+        "unit": "分钟",
+        "min": 0,
+        "max": 1440,
+        "scale": 0,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "account_uid",
+      "extContent": "{\"trigger\":\"direct\",\"frequency\":10}",
+      "id": 114,
+      "mode": "rw",
+      "name": "账户名UID",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_fault",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 115,
+      "mode": "ro",
+      "name": "子设备异常",
+      "property": {
+        "label": [
+          "impeller_motor_err",
+          "left_motor_err",
+          "right_motor_err"
+        ],
+        "type": "bitmap",
+        "maxlen": 3
+      },
+      "scope": "fault",
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_sun_energy_efficiency",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 116,
+      "mode": "rw",
+      "name": "太阳能效率",
+      "property": {
+        "unit": "%",
+        "min": 0,
+        "max": 100,
+        "scale": 0,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "app_online_state",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 117,
+      "mode": "rw",
+      "name": "网关通信状态",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_upgrade_state",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 118,
+      "mode": "rw",
+      "name": "子设备固件更新状态",
+      "property": {
+        "range": [
+          "no_upgrade",
+          "upgrading",
+          "upgrade_ok",
+          "upgrade_fail"
+        ],
+        "type": "enum"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_rst",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 119,
+      "mode": "rw",
+      "name": "重置设备",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_timer",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 120,
+      "mode": "rw",
+      "name": "定时器",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_add_flag",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 121,
+      "mode": "rw",
+      "name": "子设备已配对标志",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_mode",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 122,
+      "mode": "rw",
+      "name": "设备模式",
+      "property": {
+        "range": [
+          "continuous",
+          "schedule",
+          "smart"
+        ],
+        "type": "enum"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_ctrl",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 123,
+      "mode": "rw",
+      "name": "设备状态",
+      "property": {
+        "range": [
+          "running",
+          "paused",
+          "stop"
+        ],
+        "type": "enum"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_pool_h",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 125,
+      "mode": "rw",
+      "name": "泳池水温华氏",
+      "property": {
+        "unit": "℉",
+        "min": -1000,
+        "max": 2200,
+        "scale": 1,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_temp_unit",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 126,
+      "mode": "rw",
+      "name": "摄氏华氏切换标志",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_direction",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 127,
+      "mode": "rw",
+      "name": "设备上下方向",
+      "property": {
+        "range": [
+          "forward_ok",
+          "backward_ok",
+          "forward_err",
+          "backward_err",
+          "stop",
+          "stop_err"
+        ],
+        "type": "enum"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "dev_pair_result",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 128,
+      "mode": "rw",
+      "name": "配对结果",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "exit_remote_ctrl",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 129,
+      "mode": "rw",
+      "name": "是否退出遥控模式",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "left_right",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 130,
+      "mode": "rw",
+      "name": "设备左右方向",
+      "property": {
+        "range": [
+          "left_ok",
+          "right_ok",
+          "left_err",
+          "right_err",
+          "stop",
+          "stop_err"
+        ],
+        "type": "enum"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "charger",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 131,
+      "mode": "ro",
+      "name": "充电状态",
+      "property": {
+        "type": "bool"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "max_battary",
+      "extContent": "{\"trigger\":\"direct\"}",
+      "id": 132,
+      "mode": "ro",
+      "name": "最大电量时长",
+      "property": {
+        "unit": "hr",
+        "min": 0,
+        "max": 100,
+        "scale": 0,
+        "step": 1,
+        "type": "value"
+      },
+      "trigger": "direct",
+      "type": "obj"
+    },
+    {
+      "code": "gw_weather",
+      "extContent": "{\"trigger\":\"direct\",\"frequency\":10}",
+      "id": 133,
+      "mode": "ro",
+      "name": "设备天气",
+      "property": {
+        "type": "string",
+        "maxlen": 255
+      },
+      "trigger": "direct",
+      "type": "obj"
+    }
+  ]
+}
